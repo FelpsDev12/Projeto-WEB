@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: helvetica;
+    color: var(--fontColor);
+}
+
+:root {
+    --green: #00FF00;
+    --white: #ffffff;
+    --black: #000000;
+}
+
+body {
+    font-family: monospace;
+    background: var(--bg);
+}
+
+main {
+    width: 100dvw;
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.switchThemeBtn {
+        border: solid var(--btnBorder) 2px;
+        background: var(--btnBg);
+        color: var(--btnFontColor);
+        background: transparent;
+        
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        border-radius: 10px;
+        padding: 3px;
+    }
+
+.switchThemeBtn:focus { outline-style: none;}
+
+ul {
+    font-family: helvetica;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.list {
+    list-style: square;
+}
+
+li {
+    list-style: circle;
+}
+
+.light-teme {
+    --fontColor: var(--black);
+    --bg: var(--green);
+
+    --btnBorder: var(--black);
+    --btnBg: var(--green);
+    ---btnFontColor: var(--black);
+}
+
+.dark-teme {
+    --fontColor: var(--green);
+    --bg: var(--black);
+
+    --btnBorder: var(--green);
+    --btnBg: var(--black);
+    ---btnFontColor: var(--green);
+}
